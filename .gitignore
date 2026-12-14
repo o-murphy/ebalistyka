@@ -96,3 +96,6 @@ packages/**/pubspec.lock
 
 # LMDB lock file, rewritten by the ob_migrate tests
 test/ob_migrate/fixtures/lock.mdb
+
+# Nested build output (flutter test/build artifacts in subpackages)
+**/build/
