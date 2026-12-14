@@ -4,12 +4,12 @@ version: 0.0.1
 # repository: https://github.com/my_org/my_repo
 
 environment:
-  sdk: ^3.13.4
+  sdk: ^3.14.0
 
 # Add regular dependencies here.
 dependencies:
   args: ^2.7.0
-  xml: ^7.1.0
+  xml: ^7.2.0
 
 dev_dependencies:
   lints: ^6.1.0

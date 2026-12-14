@@ -1,8 +1,8 @@
 flutter:
-    ref: 3.47.9
+    ref: 3.50.3
 
 
-foreign-deps-ref: 7d0fa42f2e556d87edf82c28d74fc2164837f725
+foreign-deps-ref: 8cbfb5db7f58703478e745bbf798d86cfbda02f4
 
 icons:
   - size: 16x16
